@@ -1,0 +1,17 @@
+{
+  "scope": "Independently verified CPU-only allocation identity and exact startup closure; production pre-entry authorized, no physical scientific result.",
+  "worker_repair_seal": "c02a2b3c707f4faebf5249e1522ea1ac74462bdfe53bed41b238908dd5957d54",
+  "independent_activation_seal": "5508e52200e15e71e978f3fa0d62ecb55e140233beb33b8346767232962f17fc",
+  "parent_checked_bind_exit": 0,
+  "child_checked_fresh_bind_exit": 0,
+  "child_expected_negative_count": 9,
+  "child_expected_negative_exit": 2,
+  "thin_integration": {
+    "original_m1_synthetic_expected_inner_exit": 2,
+    "outer_exit": 2
+  },
+  "deployment_file_count": 68,
+  "production_pre_entry": "GO_J2A_PRE_ENTRY_APPROVED",
+  "physical_gpu_cost_science_evidence": "NOT_RUN_IN_THIS_RECEIPT",
+  "J3_released": false
+}
