@@ -1,0 +1,32 @@
+{
+  "project": "Nested Learning + Sleep",
+  "stage": "J2 offline integration",
+  "date": "2026-11-28",
+  "status": "ENGINEERING_CPU_ONLY",
+  "package_verified_entries": 2827,
+  "core_children": {
+    "total": 86,
+    "successful": 14,
+    "expected_nonzero_rejections": 72
+  },
+  "cold_next_wake": {
+    "profiles": [
+      "FP32",
+      "BF16 storage"
+    ],
+    "owned_gradients_per_profile": 224,
+    "verified_equal": [
+      "owned persistent/fast pre-update gradients",
+      "forward",
+      "loss",
+      "end state"
+    ],
+    "active_receiver_cold_gradient_equality": "not established"
+  },
+  "production": {
+    "model_loading_and_gpu": "not run",
+    "scientific_qualification": "not run",
+    "submission": "not submitted"
+  },
+  "scope": "Aggregate engineering evidence only. No code, datasets, raw logs, or third-party reviewer access."
+}
