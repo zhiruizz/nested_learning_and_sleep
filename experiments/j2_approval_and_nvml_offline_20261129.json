@@ -1,0 +1,33 @@
+{
+  "scope": "Independently accepted local CPU-only engineering successors, not job or scientific approval.",
+  "worker_release": "ebfbc0a0e34583b3e99a849827ed21810acddf4130bc8572858d5e599ba1311b",
+  "independent_review": "640087b28afd65d009f97de3b5585cdec8bf4908a22c20ad30dbb353903c3dc3",
+  "approved_recipe_rebind": {
+    "source_unchanged": true,
+    "valid_fixture_lengths": [
+      1,
+      64,
+      64
+    ],
+    "approval_exit": 0,
+    "ABI_exit": 0,
+    "closed_production_exit": 2
+  },
+  "native_resource_interface": {
+    "CPU_stub_only": true,
+    "fail_closed_cases": 74,
+    "positive_exact_byte_measurement": true,
+    "inner_failure_exit": 2,
+    "outer_failure_exit": 2,
+    "successor_started": false,
+    "standalone_C_layout_and_signatures_verified": 7
+  },
+  "production_pre_entry": {
+    "status": "HOLD",
+    "causes": [
+      "Verified allocation identity does not yet reach backend checkpoint context; inherited guard correctly refuses",
+      "Proposed output argv lacks the required evidence/ directory segment"
+    ],
+    "actual_GPU_science_or_job": "NOT_RUN"
+  }
+}
