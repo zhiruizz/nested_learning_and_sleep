@@ -1,0 +1,17 @@
+{
+  "scope": "CPU-only startup regression after actual Slurm job 41 failed; no new job, device, model or science result.",
+  "job_id": 41,
+  "classification": "captured-module load order",
+  "worker_fresh_process_tests": 16,
+  "independent_supervisor_fresh_process_tests": 8,
+  "expected_regression_exits": 2,
+  "old_failure_reproduced": true,
+  "fixed_launch_reaches_unchanged_injected_resource_failure_and_records_terminal": true,
+  "existing_identity_and_negative_checks_preserved": true,
+  "mechanical_verifier_exit": 0,
+  "review_seal": "1092c9bbfb5f4477151c091ba5ce9ddae60d3940c63170b88c530ba51d1ac71c",
+  "candidate_files": 69,
+  "second_job_authorization": "awaiting_owner",
+  "allow_submit": false,
+  "J3_released": false
+}
