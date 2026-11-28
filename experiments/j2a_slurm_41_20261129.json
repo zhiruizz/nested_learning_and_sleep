@@ -1,0 +1,22 @@
+{
+  "JobID": 41,
+  "job": "J2a",
+  "state": "FAILED",
+  "external_exit_code": "2:0",
+  "elapsed_seconds": 1,
+  "resources": {
+    "GPU": 1,
+    "cpus": 6,
+    "memory": "48G",
+    "time_limit_hours": 6
+  },
+  "staged_exact_file_count": 68,
+  "batch_integrity": "PASS",
+  "stage": "ENTRY_PRE_MODEL_PRE_DEVICE",
+  "exception": "ModuleNotFoundError",
+  "first_cause": "Captured nls.runtime.job_lifecycle import occurred before its loader completed.",
+  "outer_and_inner_terminals": "ABSENT",
+  "actual_model_or_science_or_cost_evidence": "NOT_RUN",
+  "rerun_performed": false,
+  "J3_released": false
+}
