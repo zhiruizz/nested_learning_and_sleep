@@ -1,0 +1,55 @@
+{
+  "scope": "Independently accepted CPU synthetic engineering baseline only; no real model, GPU, production qualification or Slurm submission.",
+  "release_sha256": "334c3a8ddd61ad72b6dc52a8468bb43747895d461d3301e7ae8a233379e29623",
+  "review_sha256": "4caaa7b5416eec512bc2f5805a2d0d38563486fb6d3e31d9ebfff94fb60ab68f",
+  "baseline": "ACCEPT_OFFLINE_ENGINEERING_R6",
+  "cases": {
+    "core_pass": 16,
+    "core_expected_refusals": 41,
+    "additional_expected_refusals": 4,
+    "abi_positive": 2,
+    "independently_checked_icl_tables": 27,
+    "byte_identical_active_receiver_gradient_tensors": 28
+  },
+  "nine_task_runs": {
+    "complete_positive_exit": 0,
+    "D_zero_F_nonzero_exit": 0,
+    "late_cleanup_expected_exit": 2
+  },
+  "F_zero": {
+    "expected_exit": 2,
+    "draws": 311,
+    "updates": 67,
+    "successor_started": false
+  },
+  "per_complete_run": {
+    "scheduled_awake_updates": 5400,
+    "KS_updates": 1800,
+    "charged_leaves": 11485,
+    "cold_children": 12
+  },
+  "budget_fixture": {
+    "cumulative": [
+      13,
+      26,
+      117
+    ],
+    "remaining": [
+      104,
+      91,
+      0
+    ],
+    "fixed_J3_projection": [
+      2340,
+      2340,
+      2340
+    ],
+    "physical_gpu_fit": "not evaluated"
+  },
+  "additional_fp32_diagnostic": {
+    "byte_equal": false,
+    "max_abs_gradient_difference": 0.000034809112548828125,
+    "new_gate": false
+  },
+  "actual_j2_science": "HOLD"
+}
