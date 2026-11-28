@@ -1,0 +1,30 @@
+{
+  "project": "Nested Learning + Sleep",
+  "stage": "J2 owner-frozen offline integration",
+  "date": "2026-11-28",
+  "status": "ENGINEERING_CPU_ONLY",
+  "sealed_entries": 2096,
+  "pinned_entry_invocations": {
+    "total": 44,
+    "successful": 5,
+    "expected_nonzero_rejections": 39
+  },
+  "checks": [
+    "zero-pending-nonzero-fast path",
+    "causal 64 teacher + 400 fresh current student continuations and 100 updates per planned arm/task",
+    "paired seeds",
+    "positional EOS/PAD",
+    "unchanged baseline scale",
+    "authoritative cleanup rejection"
+  ],
+  "synthetic_library_control": {
+    "vocabulary_size": 64,
+    "default_top_k_retained_with_temperature_and_top_p_one": 50,
+    "worker_direct_sampler_defect_demonstrated": false
+  },
+  "production": {
+    "model_loading_and_gpu": "not run",
+    "scientific_qualification": "not run",
+    "submission": "not submitted"
+  }
+}
