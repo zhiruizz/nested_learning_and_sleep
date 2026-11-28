@@ -1,0 +1,17 @@
+{
+  "run": "nls-r2-20261128-offline",
+  "scope": "synthetic offline controls only; no native-model mechanism proof",
+  "decision": "GO_REVIEW_COMPLETE_LOCAL_CONTROLS_ONLY",
+  "work_order_sha256": "375f32ac72361280d0b017709bd0ba664e58efab9a2e0a2fbc12a4467bae7f54",
+  "candidate_manifest_sha256": "f89bdf9d1dcd2acadd18ea7a0b095d4b369956dbed8a4a5f6d8f742162b3bbd2",
+  "supervisor_receipt_sha256": "483e461f54763f7a17adececd9b964087d855cc57cd99e7ed680afb6e0cbca69",
+  "counts": {
+    "recorded_numerical_controls": 310,
+    "recorded_boundary_controls": 28,
+    "recorded_negative_subprocess_exit_2": 22
+  },
+  "J2": "HOLD_NOT_SUBMITTED",
+  "J3": "HOLD_NOT_SUBMITTED",
+  "scientific_gate": "HOLD",
+  "allow_submit": false
+}
