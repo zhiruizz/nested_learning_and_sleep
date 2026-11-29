@@ -1,0 +1,35 @@
+{
+  "job": "J2a",
+  "JobID": 43,
+  "slurm_state": "FAILED",
+  "exit_code": "2:0",
+  "scheduler_wall_seconds": 1000,
+  "measured_GPU_seconds": 988.5449132292271,
+  "resource_request": {
+    "gpus": 1,
+    "cpus": 6,
+    "memory": "48G",
+    "wall_hours": 6
+  },
+  "deployment_seal": "5221fbbd742c3cef87a41929ef7a404b87e6d0f1cccb52d6b46b956835de0571",
+  "device_uuid_guard": "passed to actual allocation work",
+  "resource_probes_completed": 854,
+  "N0": {
+    "targeted_native_control": "passed per run receipt",
+    "fresh_child_exit": 0,
+    "next_wake_bitwise": true,
+    "independent_file_verification": "not run in this archive"
+  },
+  "N1": {
+    "phase": "first Sleep event",
+    "M1_call": "completed",
+    "reason": "N1_M1_UNOBSERVABLE_OR_FAILED",
+    "scoring_synchronized_seconds": 150.130578125,
+    "individual_gate_numeric_values": "not in terminal or timing ledger"
+  },
+  "calls": 425,
+  "cleanup_ok": true,
+  "projection_results": 0,
+  "retry_performed": false,
+  "J3_released": false
+}
